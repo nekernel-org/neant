@@ -23,12 +23,6 @@ You will need the following:
 - `MinGW` or `Clang`, depending on the HAL/target ISA.
 - `CoreUtils`, for the core compiler utilities.
 
-### Installing
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/nekernel-org/neant/refs/heads/develop/install.sh | sh
-```
-
 ## Testing
 
 Host unit tests use GoogleTest (fetched by CMake) and need `nekrnl` checked out next to

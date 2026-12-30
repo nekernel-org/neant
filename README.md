@@ -2,6 +2,8 @@
 
 # Ne.app NeANT 🏗️
 
+The Operating System PDK to build software on top.
+
 <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-Apache--2.0-blue.svg?style=for-the-badge" alt="LICENSE"></a>
 ![GitHub Repo Stars](https://img.shields.io/github/stars/ne-app-open/neant?style=for-the-badge)
 

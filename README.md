@@ -23,12 +23,8 @@ You will need the following:
 
 ### Installing
 
-> [!NOTE]
-> On Windows, you will need to use the setup link at:
-> `curl -fsSL http://setup.nekernel.org`.
-
 ```sh
-curl -fsSL http://install.nekernel.org | sh
+curl -fsSL https://raw.githubusercontent.com/nekernel-org/neant/refs/heads/develop/install.sh | sh
 ```
 
 ## Testing

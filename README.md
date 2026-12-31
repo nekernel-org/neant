@@ -51,4 +51,4 @@ They are designed to make onboarding easier for users and developers.
 
 Ne.app has a user group on our [Discord](https://discord.gg/uD76Qweght).
 
-###### Copyright 2022-2026, Ne.app. Licensed under Apache 2.0.
+###### Copyright 2022-2027, Ne.app.

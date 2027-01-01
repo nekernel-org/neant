@@ -11,7 +11,7 @@ echo "==> COMING SOON: ANT AND NEANT DRIVERS REPOSITORY WILL SOON BE AVAILABLE."
 ARCH=x64
 PROFILE=release-efi-pc
 
-SRC=src
+SRC=neant
 KRNL=krnl
 NEBUILD=bld
 NCC=ncc
@@ -21,10 +21,10 @@ GIT=git
 
 mkdir ${DIST}
 
-${GIT} ${FLAGS} https://github.com/ne-app-open/${SRC}.git ${DIST}/${SRC}
-${GIT} ${FLAGS} https://github.com/ne-app-open/${KRNL}.git ${DIST}/${KRNL}
-${GIT} ${FLAGS} https://github.com/ne-app-open/${NEBUILD}.git ${DIST}/${NEBUILD}
-${GIT} ${FLAGS} https://github.com/ne-app-open/${NCC}.git ${DIST}/${NCC}
+${GIT} ${FLAGS} https://github.com/nekernel-org/${SRC}.git ${DIST}/${SRC}
+${GIT} ${FLAGS} https://github.com/nekernel-org/${KRNL}.git ${DIST}/${KRNL}
+${GIT} ${FLAGS} https://github.com/nekernel-org/${NEBUILD}.git ${DIST}/${NEBUILD}
+${GIT} ${FLAGS} https://github.com/nekernel-org/${NCC}.git ${DIST}/${NCC}
 
 cd ${DIST}
 
